@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(189, 230, 247);
+    font-family: Ink Free, sans-serif;
+}
+
+#trip-checklist {
+    background-color: rgb(132, 175, 253);
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid 3px rgb(228, 255, 248);
+}
+
+.todo-list {
+    list-style-type: none;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(228, 255, 248);
+    margin: 20px;
+    padding: 5px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.todo-list>li {
+    margin-bottom: 20px;
+    margin-right: 40px;
+    padding: 5px;
+    border: dotted 3px ivory;
+    background-color: ivory;
+}
+
+.sub-item-link:hover {
+    color: rgb(194, 165, 127);
+}
+
+.sub-item-link:active {
+    color: rgb(187, 7, 7)
+}
+
+.sub-item-link:focus {
+    outline: rgb(14, 14, 110);
+}
+
+.sub-item-link:visited {
+    color: rgb(182, 7, 182)
+}
